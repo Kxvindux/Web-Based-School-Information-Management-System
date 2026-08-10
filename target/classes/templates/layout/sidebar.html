@@ -1,0 +1,25 @@
+<aside th:fragment="sidebar(activeItem)" class="sidebar">
+  <div class="brand">
+    <img th:src="@{/images/logo.svg}" alt="WSIMS logo"/>
+    <div class="brand-text">WSIMS<small>SISA &middot; School System</small></div>
+  </div>
+
+  <div class="nav-section-label">Overview</div>
+  <a th:href="@{/dashboard}" class="nav-item" th:classappend="${activeItem == 'dashboard'} ? 'active'">
+    <i class="bi bi-grid-1x2-fill"></i> Dashboard
+  </a>
+
+  <div class="nav-section-label">Modules</div>
+  <a th:href="@{/modules/academic}" class="nav-item" th:classappend="${activeItem == 'academic'} ? 'active'"><i class="bi bi-mortarboard-fill"></i> Academic Management</a>
+  <a th:href="@{/modules/students}" class="nav-item" th:classappend="${activeItem == 'students'} ? 'active'"><i class="bi bi-person-vcard-fill"></i> Student Information</a>
+  <a th:href="@{/modules/attendance}" class="nav-item" th:classappend="${activeItem == 'attendance'} ? 'active'"><i class="bi bi-calendar2-check-fill"></i> Attendance</a>
+  <a th:href="@{/modules/timetable}" class="nav-item" th:classappend="${activeItem == 'timetable'} ? 'active'"><i class="bi bi-clock-fill"></i> Timetable &amp; Assignments</a>
+  <a th:href="@{/modules/comm}" class="nav-item" th:classappend="${activeItem == 'comm'} ? 'active'"><i class="bi bi-megaphone-fill"></i> Communication</a>
+  <a th:href="@{/modules/reports}" class="nav-item" th:classappend="${activeItem == 'reports'} ? 'active'"><i class="bi bi-bar-chart-fill"></i> Reporting</a>
+  <a th:href="@{/modules/access}" class="nav-item" th:classappend="${activeItem == 'access'} ? 'active'"><i class="bi bi-shield-lock-fill"></i> User &amp; Access</a>
+  <a th:href="@{/modules/resources}" class="nav-item" th:classappend="${activeItem == 'resources'} ? 'active'"><i class="bi bi-building-fill"></i> Resources &amp; Facilities</a>
+
+  <div class="nav-section-label">Account</div>
+  <a th:href="@{/profile}" class="nav-item"><i class="bi bi-person-circle"></i> My Profile</a>
+</aside>
+<div th:fragment="backdrop" id="sidebarBackdrop" class="sidebar-backdrop"></div>
