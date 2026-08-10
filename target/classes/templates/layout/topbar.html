@@ -1,0 +1,20 @@
+<header th:fragment="topbar" class="topbar">
+  <div class="left">
+    <button id="hamburgerBtn" class="hamburger" type="button" aria-label="Open menu">
+      <i class="bi bi-list"></i>
+    </button>
+    <span class="school-tag">SISA &middot; South International School Academy</span>
+  </div>
+  <div class="who">
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <i class="bi bi-moon-stars-fill"></i>
+    </button>
+    <button class="icon-btn" type="button" aria-label="Notifications" title="Notifications (wired up on the Communication branch)">
+      <i class="bi bi-bell-fill"></i>
+      <span class="badge-dot"></span>
+    </button>
+    <span class="role-pill" th:text="${user.role}">ROLE</span>
+    <span th:text="${user.fullName}">Full Name</span>
+    <a th:href="@{/logout}" class="logout-link">Log out</a>
+  </div>
+</header>
